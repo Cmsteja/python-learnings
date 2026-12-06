@@ -11,6 +11,9 @@ tags: [sql, database]
 
 ## What it is
 
+Syntax:
+
+
 ## Why it matters
 
 ## Key concepts
