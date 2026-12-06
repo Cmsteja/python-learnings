@@ -1,8 +1,9 @@
 {
-  "readableLineLength": true,
   "userIgnoreFilters": [
     ".venv/",
     ".idea/",
     "templates/"
-  ]
+  ],
+  "readableLineLength": true,
+  "alwaysUpdateLinks": true
 }
