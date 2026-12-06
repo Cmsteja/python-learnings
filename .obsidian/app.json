@@ -1,4 +1,5 @@
 {
+  "readableLineLength": true,
   "userIgnoreFilters": [
     ".venv/",
     ".idea/",

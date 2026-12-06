@@ -1,3 +1,22 @@
 {
-  "showRibbon": true
+  "showRibbon": true,
+  "cssTheme": "AnuPpuccin",
+  "translucency": false,
+  "baseFontSize": 16,
+  "enabledCssSnippets": [
+    "cornell-main-v2",
+    "cornell-banner-v2",
+    "MCL Wide Views",
+    "MCL Multi Column",
+    "MCL Gallery Cards",
+    "nick-milo-callouts",
+    "learnings-typography"
+  ],
+  "textFontFamily": "-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif",
+  "interfaceFontFamily": "-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif",
+  "theme": "moonstone",
+  "accentColor": "#8b6df0",
+  "showViewHeader": true,
+  "nativeMenus": true,
+  "monospaceFontFamily": "Menlo, Monaco, monospace"
 }
