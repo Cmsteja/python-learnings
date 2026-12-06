@@ -4,26 +4,36 @@ type: index
 
 # Learnings
 
-Single source of notes. One folder per area, one note per topic.
+Start here for all learning notes. Folders hold the files; this page is the map.
 
 ## AI
-- [[ai/index|AI]] → [[ai/terminologies/index|Terminologies]], [[ai/mcp/index|MCP]]
-- [[langgraph-tutorial/index|LangGraph tutorial]]
+- LangGraph: [[langgraph-tutorial/concepts/elements|Core elements]]
+  - Examples in `langgraph-tutorial/`: `Graph1.py`–`Graph4.py`, `annotations.py`
 
 ## Databases
-- [[databases/index|Databases]]
-  - SQL → [[databases/sql/index|SQL index]]: [[databases/sql/mysql|MySQL]], [[databases/sql/mariadb|MariaDB]]
-  - NoSQL → [[databases/nosql/index|NoSQL index]]: [[databases/nosql/mongodb|MongoDB]], [[databases/nosql/aerospike|Aerospike]], [[databases/nosql/cassandra|Cassandra]]
+- Overview: [[databases/NOTES|Database notes]]
+- SQL: [[databases/sql/sql-basics|Basics]], [[databases/sql/mysql|MySQL]], [[databases/sql/mariadb|MariaDB]]
+- NoSQL: [[databases/nosql/mongodb|MongoDB]], [[databases/nosql/cassandra|Cassandra]], [[databases/nosql/aerospike|Aerospike]]
+
+## Java
+- [[java/Nomenclature|Nomenclature]]
+- [[java/threads|Threads, Dropwizard and virtual threads]]
 
 ## Python
-- [[python-lang-cp/index|Python language]]
+- [[python-lang-cp/PYTHON LANGUAGE|Python language]]
+- [[python-lang-cp/PYTHON CODE BLOCKS|Code blocks and patterns]]
 
-## Projects
-- `stocks/`
-- `targets/`
+## DSA
+- [[DSA/Time Complexity|Time complexity]]
+- [[DSA/DSA PATTERNS|DSA patterns]]
+- [[DSA/COMMON DSA PATTERNS|Common DSA patterns]]
 
-## How to use
-- New topic: copy [[templates/topic|the topic template]] into the right folder, rename it, fill the frontmatter.
-- Link anything to anything with a wikilink (e.g. a Python note → a Java note).
-- Keep code files (`.py`, `.java`) next to their notes; they show up in the vault too.
-- Status values: `todo`, `learning`, `done` (searchable later with Dataview).
+## System design
+- HLD: [[HLD/Ticket Booking System|Ticket booking system]] (empty note, ready to develop)
+
+## Tools
+- [[ides/intellij/intellij-internals|IntelliJ internals]]
+
+## Keep this map useful
+- Add each new learning note under its topic above when you create it.
+- Use `[[note name]]` inside notes to connect related ideas across folders.

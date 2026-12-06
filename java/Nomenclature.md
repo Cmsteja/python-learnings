@@ -1,0 +1,5 @@
+
+- semaphores:
+- static:
+- volatile
+- synchronized
