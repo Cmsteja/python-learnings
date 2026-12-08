@@ -1,0 +1,1 @@
+//This is similar to factory in factory u use interface here u use abstract classes
