@@ -125,4 +125,15 @@ joined = "".join(["a", "b", "c"])  # "abc"
 
 Use `startswith()`, `endswith()`, and `split()` for common checks/parsing. Build strings with `join()` rather than repeated concatenation in a large loop.
 
+
+
+## Python Data Structures:
+  
+PYTHON DATA STRUCTURES:  
+    1. Array  
+    2. Tuple  
+    3. HashMap/Dict  
+    4. SortedList  
+    5. dequeue
+
 Related: [[python/PYTHON CODE BLOCKS|Prefix sums, GCD/LCM, and bit patterns]] · [[python/syllabus|Python learning plan]].
