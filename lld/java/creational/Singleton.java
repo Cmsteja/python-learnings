@@ -1,15 +1,15 @@
 class Singleton{
 
-    class EagerSingleton{
-        private static EagerSingleton singleton;
+    static class EagerSingleton{
+        private static final EagerSingleton singleton = new EagerSingleton();
         private EagerSingleton(){    }
-        public EagerSingleton getSingleton() {
+        public static EagerSingleton getSingleton() {
 
             return singleton;
         }
     }
 
-    class BillplughSingleton{
+    static class BillplughSingleton{
         private static class BillplughSingletonHelper{
             private static final BillplughSingleton INSTANCE = new BillplughSingleton();
         }
@@ -19,13 +19,13 @@ class Singleton{
         }
     }
 
-    class ThreadSafeSingleton{
+    static class ThreadSafeSingleton{
         private static ThreadSafeSingleton singleton;
         private ThreadSafeSingleton(){}
 
         public static synchronized ThreadSafeSingleton getSingleton() {
             if (singleton == null){
-                this.singleton = new ThreadSafeSingleton();
+                singleton = new ThreadSafeSingleton();
             }
             return singleton;
         }
