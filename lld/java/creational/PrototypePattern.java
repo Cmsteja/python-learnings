@@ -1,3 +1,5 @@
+package creational;
+
 import java.util.Map;
 
 class PrototypePattern{
