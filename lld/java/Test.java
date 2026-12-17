@@ -55,7 +55,7 @@ public class Test {
 
         // Q3: Calculate the total itemSize (long) of all NOT archived files.
         long activeTotalSize = files.stream().filter(fileItem -> !fileItem.isArchived()).mapToLong(FileItem::getItemSize).sum(); // TODO: files.stream()...
-        long size = files.stream().map(FileItem::getItemSize).reduce(0L, Long::sum)
+        long size = files.stream().map(FileItem::getItemSize).reduce(0L, Long::sum);
         System.out.println("Q3 (Active total size): " + activeTotalSize); // Expected: 5700
 
         // Q4: Check (boolean) if ANY file has an itemSize greater than 2000.
