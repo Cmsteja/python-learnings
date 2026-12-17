@@ -78,15 +78,13 @@ public class Composite {
 
     public  void main(String [] args){
         FileItem file = new File("testFile",10);
-        FileItem secondFile = new File("secondFile",20);
         Folder folder = new Folder("testFolder");
         folder.addFile(file);
-        folder.addFile(secondFile);
+        folder.addFile(file);
         folder.printDirectory("");
         System.out.println(folder.getSize());
-        folder.removeFile(secondFile);
-        System.out.println(folder.getSize());
         file.printDirectory("");
+
     }
 
 
