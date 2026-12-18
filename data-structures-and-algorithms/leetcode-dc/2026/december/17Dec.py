@@ -25,6 +25,8 @@ def main(nums):
         # it means that you sum the max length till the index i-1 possible +2
         # if the d[i+2]*2==s it means that the max length possible starting from the index i+1 possible
         ans = max(ans, 2+l+r)
+        mp= {}
+        mp.get()
     return min(ans,n-1)+1
 
 
