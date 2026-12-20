@@ -4,15 +4,15 @@ Python already has lists, dictionaries, and sets built in. Import only the speci
 
 ## Choose the right tool
 
-| Need | Tool | Key cost |
-| --- | --- | --- |
-| Indexed sequence or stack | `list` | Index O(1); append amortised O(1) |
-| Queue / operations at both ends | `deque` | Append/pop at either end O(1) |
-| Membership / deduplication | `set` | Lookup average O(1) |
-| Key → value lookup | `dict` | Lookup average O(1) |
-| Frequency counts | `Counter` | Counting n values: O(n) average |
-| Repeated smallest-item retrieval | `heapq` | Peek O(1); push/pop O(log n) |
-| Search a sorted sequence | `bisect` | Search O(log n); list insertion O(n) |
+| Need                             | Tool      | Key cost                             |
+| -------------------------------- | --------- | ------------------------------------ |
+| Indexed sequence or stack        | `list`    | Index O(1); append amortised O(1)    |
+| Queue / operations at both ends  | `deque`   | Append/pop at either end O(1)        |
+| Membership / deduplication       | `set`     | Lookup average O(1)                  |
+| Key → value lookup               | `dict`    | Lookup average O(1)                  |
+| Frequency counts                 | `Counter` | Counting n values: O(n) average      |
+| Repeated smallest-item retrieval | `heapq`   | Peek O(1); push/pop O(log n)         |
+| Search a sorted sequence         | `bisect`  | Search O(log n); list insertion O(n) |
 
 ## Lists and stacks
 
