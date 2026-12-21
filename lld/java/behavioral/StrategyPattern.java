@@ -2,6 +2,18 @@ package behavioral;
 
 import java.util.Map;
 
+/*
+ * STRATEGY
+ *
+ * Use: make a family of algorithms interchangeable behind one interface.
+ * When to use: behavior should be pluggable - payment providers, routing, comparators, compression.
+ *
+ * Ask yourself:
+ * - Is there an if/else/switch over algorithms that keeps growing?
+ * - Does the client pick the algorithm, or does the object transition by itself? (else State)
+ * - Does the strategy need context data? (pass a context object, don't store state in the strategy)
+ * - Do you need a default/fallback strategy?
+ */
 public class StrategyPattern {
     public interface Strategy{
         public void call(String random);

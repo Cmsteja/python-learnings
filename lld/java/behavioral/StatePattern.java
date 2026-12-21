@@ -1,5 +1,18 @@
 package behavioral;
 
+/*
+ * STATE
+ *
+ * Use: change an object's behavior when its internal state changes - it looks like it changed class.
+ * When to use: behavior depends on a state machine - order lifecycle, vending machine, TCP connection.
+ *
+ * Ask yourself:
+ * - Does behavior differ per state and do transitions happen at runtime?
+ * - Who owns transitions - the context or the states? (pick one and stay consistent)
+ * - Is every state reachable and exitable? (draw the state diagram first)
+ * - Are there terminal states? (return this, not null)
+ * - Is it really State, or just Strategy the client picks? (states transition themselves, strategies don't)
+ */
 public class StatePattern {
     public interface State {
         void process(String message);
